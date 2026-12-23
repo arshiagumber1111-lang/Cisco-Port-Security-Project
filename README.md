@@ -56,3 +56,13 @@ This project provides practical experience in configuring and testing switch por
 
 ## 👩‍💻 Author
 **Arshia Gumber**
+
+## 📸 Project Screenshots
+
+### Network Topology
+
+![Cisco Port Security Network Topology](screenshots/topology.png)
+
+## 🎥 Project Demonstration
+
+[Click here to watch the Cisco Port Security Project Demo](DEMO.mp4)
